@@ -1,0 +1,1 @@
+Welcome to the nikita-kochnov wiki! I love banana https://yandex.ru/video/preview/11843531504909666715?from=tabbar&parent-reqid=1743624790480578-1581034626274810380-balancer-l7leveler-kubr-yp-vla-48-BAL&text=rickroll
